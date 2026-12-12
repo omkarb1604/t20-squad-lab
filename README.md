@@ -1,5 +1,7 @@
 # T20 Squad Lab
 
+[Try the live squad simulator](https://4p3ts9yqcpkqxpfpy8xwhk.streamlit.app/)
+
 What changes if Virat Kohli takes David Warner’s 26 balls in the same synthetic XI? Using the included 2023 profiles, the model moves from **66.4% to 68.7% estimated season win rate**, or about **0.32 additional wins over 14 games**. The side faces fewer dots and lasts longer between wickets, even though boundaries come less frequently.
 
 ## Try the swap
